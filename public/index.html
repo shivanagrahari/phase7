@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div>
+          <h1>CollabNotes</h1>
+          <p>Create, edit and share Markdown notes with your team.</p>
+        </div>
+    
+        <button id="refreshButton" class="secondary-button" type="button">
+          Refresh Notes
+        </button>
+      </header>
+    
+      <main class="layout">
+        <section class="editor-card">
+          <h2 id="formHeading">Create a Note</h2>
+    
+          <form id="noteForm">
+            <label for="author">Your name</label>
+            <input
+              id="author"
+              type="text"
+              placeholder="Enter your name"
+              maxlength="60"
+              required
+            />
+    
+            <label for="title">Note title</label>
+            <input
+              id="title"
+              type="text"
+              placeholder="e.g. JavaScript Study Notes"
+              maxlength="120"
+              required
+            />
+    
+            <label for="content">Markdown content</label>
+            <textarea id="content"></textarea>
+    
+            <div class="form-actions">
+              <button id="saveButton" type="submit">Save Note</button>
+              <button id="newButton" class="secondary-button" type="button">
+                New Note
+              </button>
+            </div>
+          </form>
+    
+          <p id="statusMessage" role="status"></p>
+        </section>
+    
+        <section class="notes-card">
+          <div class="notes-heading">
+            <div>
+              <h2>Shared Notes</h2>
+              <p>Notes saved by everyone using this app.</p>
+            </div>
+    
+            <span id="noteCount">0 notes</span>
+          </div>
+    
+          <div id="notesList" class="notes-list">
+            <p>Loading notes...</p>
+          </div>
+        </section>
+      </main>
+    
+      <script src="https://cdn.jsdelivr.net/simplemde/latest/simplemde.min.js"></script>
+      <script src="/script.js"></script> 
+</body>
+</html>
